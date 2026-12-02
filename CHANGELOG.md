@@ -1,5 +1,11 @@
 # Changelog
 
+## Portfolio V4.3 — StreamDiz goes public (2026-12-02)
+
+- NextStream renamed to StreamDiz everywhere, with "formerly NextStream" on the card and case study
+- StreamDiz source is now public: "View source" and "Read the code on GitHub" links to github.com/kennycharlesdev/streamdiz
+- Status changed from "Private beta prep" to "Open source · beta prep" on the site and resume
+
 ## Portfolio V4.2 — About story + Homelab (2026-11-13)
 
 - About rewritten as a story: Nassau to Naples, resort and warehouse work to shipping software (facts from the resume)
