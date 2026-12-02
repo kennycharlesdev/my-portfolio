@@ -1348,7 +1348,8 @@ h3 {
 .pipeline .flow.d3,
 .pipeline .flow.d4,
 .pipeline .flow.d5,
-.pipeline .flow.d6 {
+.pipeline .flow.d6,
+.pipeline .flow.d7 {
   stroke: var(--cyan);
   filter: drop-shadow(0 0 4px rgba(63, 224, 208, 0.8));
 }
@@ -1363,6 +1364,10 @@ h3 {
 
 .pipeline .flow.d6 {
   animation-delay: -1.8s;
+}
+
+.pipeline .flow.d7 {
+  animation-delay: -2.2s;
 }
 
 @keyframes flow {
