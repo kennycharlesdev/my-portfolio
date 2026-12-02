@@ -86,7 +86,7 @@
 
         <div class="container hero-grid">
           <div class="hero-copy">
-            <p class="status-pill reveal"><span class="pulse-dot"></span> Open to developer &amp; AI automation roles</p>
+            <p class="status-pill reveal"><span class="pulse-dot"></span> Available now · junior developer, support &amp; AI automation roles</p>
             <h1 class="hero-title" data-split>
               I build products, AI agents &amp; automations that actually ship.
             </h1>
@@ -115,8 +115,8 @@
                 <dd>StreamDiz releases</dd>
               </div>
               <div>
-                <dt><span class="count" data-to="3">0</span></dt>
-                <dd>devices running HQ<br />(Mac, iPhone, TV)</dd>
+                <dt><span class="count" data-to="4">0</span></dt>
+                <dd>devices running HQ<br />(Mac, PC, iPhone, TV)</dd>
               </div>
             </dl>
           </div>
@@ -329,6 +329,7 @@
                 <ul class="feature-list">
                   <li>MCP server used by Claude Code, Codex and chat assistants</li>
                   <li>Voice assistant via a Mac menu-bar app and iPhone shortcut</li>
+                  <li>Windows PC companion: wake word, safe PC control, offline local AI</li>
                   <li>Roku TV channel showing a live dashboard through a local relay</li>
                 </ul>
                 <div class="meta-row">
@@ -345,13 +346,13 @@
                   <span class="status-badge status-mvp">Working MVP</span>
                 </div>
                 <p>
-                  A CRM MVP for lead tracking, follow-up tasks, session-based authentication and organization-scoped
-                  dashboards.
+                  A CRM for lead tracking and follow-up tasks, with sign-in, organization-scoped dashboards and
+                  text-message consent on every lead. New leads are sent straight to HQ.
                 </p>
                 <ul class="feature-list">
-                  <li>Lead capture, filtering and status tracking</li>
-                  <li>CSRF-protected routes and hardened auth</li>
-                  <li>Org-scoped data access, covered by API tests</li>
+                  <li>Sign-in screen, CSRF-protected routes and hardened auth</li>
+                  <li>Text consent on leads and a best-effort webhook into HQ</li>
+                  <li>Org-scoped data access, covered by 32 tests in CI</li>
                 </ul>
                 <div class="meta-row">
                   <span>Node.js</span><span>Express</span><span>SQLite</span><span>Session auth</span>
@@ -486,26 +487,29 @@
             </figure>
             <div class="case-media pipeline-media">
               <svg class="pipeline" viewBox="0 0 480 300" role="img" aria-labelledby="pipe-title">
-                <title id="pipe-title">Diagram: AI agents report to HQ, which feeds the dashboard, Mac, iPhone and TV</title>
+                <title id="pipe-title">Diagram: AI agents report to HQ, which feeds the dashboard, Mac, Windows PC, iPhone and TV</title>
                 <path class="wire" d="M110 80 C 170 80, 180 150, 240 150" />
                 <path class="wire" d="M110 220 C 170 220, 180 150, 240 150" />
-                <path class="wire" d="M240 150 C 300 150, 310 50, 370 50" />
-                <path class="wire" d="M240 150 C 300 150, 310 117, 370 117" />
-                <path class="wire" d="M240 150 C 300 150, 310 183, 370 183" />
-                <path class="wire" d="M240 150 C 300 150, 310 250, 370 250" />
+                <path class="wire" d="M240 150 C 300 150, 310 38, 370 38" />
+                <path class="wire" d="M240 150 C 300 150, 310 94, 370 94" />
+                <path class="wire" d="M240 150 C 300 150, 310 150, 370 150" />
+                <path class="wire" d="M240 150 C 300 150, 310 206, 370 206" />
+                <path class="wire" d="M240 150 C 300 150, 310 262, 370 262" />
                 <path class="flow" d="M110 80 C 170 80, 180 150, 240 150" />
                 <path class="flow d2" d="M110 220 C 170 220, 180 150, 240 150" />
-                <path class="flow d3" d="M240 150 C 300 150, 310 50, 370 50" />
-                <path class="flow d4" d="M240 150 C 300 150, 310 117, 370 117" />
-                <path class="flow d5" d="M240 150 C 300 150, 310 183, 370 183" />
-                <path class="flow d6" d="M240 150 C 300 150, 310 250, 370 250" />
+                <path class="flow d3" d="M240 150 C 300 150, 310 38, 370 38" />
+                <path class="flow d4" d="M240 150 C 300 150, 310 94, 370 94" />
+                <path class="flow d7" d="M240 150 C 300 150, 310 150, 370 150" />
+                <path class="flow d5" d="M240 150 C 300 150, 310 206, 370 206" />
+                <path class="flow d6" d="M240 150 C 300 150, 310 262, 370 262" />
                 <g class="node"><rect x="20" y="60" width="90" height="40" rx="10" /><text x="65" y="85">Claude Code</text></g>
                 <g class="node"><rect x="20" y="200" width="90" height="40" rx="10" /><text x="65" y="225">Codex</text></g>
                 <g class="node hub"><circle cx="240" cy="150" r="42" /><text x="240" y="146">HQ</text><text class="sub" x="240" y="163">Worker + D1</text></g>
-                <g class="node"><rect x="370" y="32" width="96" height="36" rx="10" /><text x="418" y="55">Dashboard</text></g>
-                <g class="node"><rect x="370" y="99" width="96" height="36" rx="10" /><text x="418" y="122">Mac app</text></g>
-                <g class="node"><rect x="370" y="165" width="96" height="36" rx="10" /><text x="418" y="188">iPhone</text></g>
-                <g class="node"><rect x="370" y="232" width="96" height="36" rx="10" /><text x="418" y="255">Roku TV</text></g>
+                <g class="node"><rect x="370" y="21" width="96" height="34" rx="10" /><text x="418" y="43">Dashboard</text></g>
+                <g class="node"><rect x="370" y="77" width="96" height="34" rx="10" /><text x="418" y="99">Mac app</text></g>
+                <g class="node"><rect x="370" y="133" width="96" height="34" rx="10" /><text x="418" y="155">Windows PC</text></g>
+                <g class="node"><rect x="370" y="189" width="96" height="34" rx="10" /><text x="418" y="211">iPhone</text></g>
+                <g class="node"><rect x="370" y="245" width="96" height="34" rx="10" /><text x="418" y="267">Roku TV</text></g>
               </svg>
             </div>
             </div>
@@ -514,9 +518,9 @@
               <h3>HQ Command Center</h3>
               <ul class="detail-list">
                 <li><strong>Status</strong> Deployed on Cloudflare and used daily as a personal tool</li>
-                <li><strong>Architecture</strong> Cloudflare Worker + D1 exposing a dashboard, REST API and MCP server; Mac app, iPhone shortcut and Roku channel as clients</li>
-                <li><strong>Challenge</strong> Coordinating several AI agents safely: per-device keys, job claims so two agents never take the same task, and a TV client that holds no secrets</li>
-                <li><strong>Result</strong> One source of truth that Claude Code and Codex both report into, with tests for policy, automation safety and voice</li>
+                <li><strong>Architecture</strong> Cloudflare Worker + D1 exposing a dashboard, REST API and MCP server; Mac app, Windows PC companion, iPhone shortcut and Roku channel as clients; LeadFlow OS sends new leads in by webhook</li>
+                <li><strong>Challenge</strong> Coordinating several AI agents safely: per-device keys, job claims so two agents never take the same task, a TV client that holds no secrets, and PC control limited to an allow-list that never runs programs</li>
+                <li><strong>Result</strong> One source of truth that Claude Code and Codex both report into, with a wake-word PC assistant that keeps working offline on a local model, and tests for policy, automation safety and voice</li>
               </ul>
             </div>
           </article>
@@ -530,9 +534,9 @@
               <h3>LeadFlow OS</h3>
               <ul class="detail-list">
                 <li><strong>Status</strong> Working MVP in active development; not intended for customer data yet</li>
-                <li><strong>Architecture</strong> Node.js, Express and SQLite CRM for lead intake, follow-up tasks, dashboards, session auth and org-scoped access</li>
-                <li><strong>Challenge</strong> Keeping multi-organization data isolated while keeping the codebase approachable</li>
-                <li><strong>Result</strong> Protected routes, CSRF checks, role-based admin access and API tests for registration, login and data isolation, run in CI on every push</li>
+                <li><strong>Architecture</strong> Node.js, Express and SQLite CRM for lead intake, follow-up tasks, dashboards, session auth and org-scoped access; an optional webhook sends each new lead to HQ</li>
+                <li><strong>Challenge</strong> Keeping multi-organization data isolated, and making the HQ webhook safe: it never slows or fails a save, retries once, times out after 5 seconds and never logs its key</li>
+                <li><strong>Result</strong> Sign-in screen, CSRF checks, role-based admin access and text-message consent, with 32 tests (auth, CSRF, data isolation, consent, webhook) run in CI on every push</li>
               </ul>
               <div class="project-links">
                 <a href="https://github.com/kennycharlesdev/leadflow-os" target="_blank" rel="noopener noreferrer">Read the code on GitHub ↗</a>

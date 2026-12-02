@@ -1,5 +1,12 @@
 # Changelog
 
+## Portfolio V4.4 — Fresh project facts (2026-12-02)
+
+- Hero badge now says "Available now · junior developer, support & AI automation roles"
+- LeadFlow OS: sign-in screen, text-message consent, webhook into HQ and 32 tests in CI (card, case study, resume)
+- HQ Command Center: Windows PC companion (wake word, allow-listed PC control, offline local AI) on the card,
+  case study, diagram and resume; stat is now 4 devices (Mac, PC, iPhone, TV)
+
 ## Portfolio V4.3 — StreamDiz goes public (2026-12-02)
 
 - NextStream renamed to StreamDiz everywhere, with "formerly NextStream" on the card and case study
